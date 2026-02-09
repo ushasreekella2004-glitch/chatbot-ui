@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chatbot UI
 
 The open-source AI chat app for everyone.
@@ -290,3 +291,6 @@ We are working on a guide for contributing.
 ## Contact
 
 Message Mckay on [Twitter/X](https://twitter.com/mckaywrigley)
+=======
+# chatbot-ui
+>>>>>>> c4433736d6759365114bbedbc97743604c10cb25
